@@ -1,4 +1,4 @@
-# open-gov.pt
+# opengov.pt
 
 Ferramentas de código aberto que tornam os serviços públicos portugueses utilizáveis por programas e por IAs.
 
